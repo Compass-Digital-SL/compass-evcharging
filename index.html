@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STILLWATT · Charge Forward. Stay a While.</title>
+<meta name="description" content="STILLWATT is an illustrative EV charging destination concept: a calm, architect-designed place to pause, power up and get back on the road. A Compass Digital portfolio concept.">
+<meta name="theme-color" content="#101B25">
+<link rel="canonical" href="https://compass-evcharging.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="STILLWATT">
+<meta property="og:title" content="STILLWATT · Charge Forward. Stay a While.">
+<meta property="og:description" content="A better place to pause, power up and get back to what moves you. An illustrative EV charging destination concept by Compass Digital.">
+<meta property="og:url" content="https://compass-evcharging.vercel.app/">
+<meta property="og:image" content="https://compass-evcharging.vercel.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A timber charging canopy lit at night with an electric car parked beneath it">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="STILLWATT · Charge Forward. Stay a While.">
+<meta name="twitter:description" content="An illustrative EV charging destination concept by Compass Digital.">
+<meta name="twitter:image" content="https://compass-evcharging.vercel.app/assets/img/og.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700&family=Figtree:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/canopy-1800.webp" imagesrcset="assets/img/canopy-900.webp 900w, assets/img/canopy-1800.webp 1800w, assets/img/canopy-2400.webp 2400w" imagesizes="100vw">
+<link rel="stylesheet" href="style.css?v=1">
+<script>/* hide animated elements only when motion will run; fail-safe if CDNs do not load */
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("js-motion");setTimeout(function(){if(!window.gsap)document.documentElement.classList.remove("js-motion")},2500)}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Scroll-linked energy line (decorative) -->
+<div class="energy" aria-hidden="true"><span class="energy__fill"></span></div>
+
+<header class="nav" data-nav>
+  <a class="brand" href="#top" aria-label="STILLWATT home">
+    <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" class="ring-bg"/><path d="M20 5a15 15 0 1 1-13.9 9.3" class="ring-arc"/><circle cx="20" cy="20" r="4" class="ring-dot"/></svg>
+    <span class="brand__word">STILLWATT</span>
+  </a>
+  <nav class="nav__links" id="site-menu" aria-label="Primary">
+    <a href="#destination">Destination</a>
+    <a href="#experience">How it works</a>
+    <a href="#infrastructure">Infrastructure</a>
+    <a href="#pause">Pause</a>
+    <a href="#visit">Visit</a>
+    <a class="nav__menu-cta" href="#contact">Get in Touch</a>
+  </nav>
+  <a class="btn btn--lime btn--sm nav__cta" href="#contact">Get in Touch</a>
+  <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu" data-menu-toggle><span></span><span></span></button>
+</header>
+
+<main id="main">
+
+<!-- A. HERO -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero__media" data-hero-media>
+    <img src="assets/img/canopy-1800.webp" srcset="assets/img/canopy-900.webp 900w, assets/img/canopy-1800.webp 1800w, assets/img/canopy-2400.webp 2400w" sizes="100vw" alt="A timber charging canopy glowing at night, an electric car parked between its tapered columns beside charging units" fetchpriority="high" width="2400" height="1600">
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <svg class="hero__ring" viewBox="0 0 600 600" aria-hidden="true">
+    <circle cx="300" cy="300" r="270" class="hr-track"/>
+    <circle cx="300" cy="300" r="270" class="hr-arc" pathLength="1"/>
+    <circle cx="300" cy="300" r="200" class="hr-inner"/>
+  </svg>
+  <div class="hero__inner">
+    <p class="mono hero__kicker" data-hero-fade><span class="dot"></span>The Electric Oasis &nbsp;/&nbsp; EV charging destination</p>
+    <h1 class="hero__title" id="hero-title">
+      <span class="line"><span class="line__in">Charge Forward.</span></span>
+      <span class="line"><span class="line__in">Stay a <em>While.</em></span></span>
+    </h1>
+    <div class="hero__foot">
+      <p class="hero__lede" data-hero-fade>A better place to pause, power up and get back to what moves you.</p>
+      <div class="hero__ctas" data-hero-fade>
+        <a class="btn btn--lime" href="#destination">Explore the Experience <span class="btn__arrow" aria-hidden="true">↓</span></a>
+        <a class="btn btn--ghost" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+  <ul class="hero__notes mono" aria-hidden="true" data-hero-fade>
+    <li><span>01</span>Covered canopy</li>
+    <li><span>02</span>Charging bays</li>
+    <li><span>03</span>Space to pause</li>
+  </ul>
+  <p class="hero__scroll mono" aria-hidden="true"><span></span>Scroll</p>
+</section>
+
+<!-- B. DESTINATION -->
+<section class="dest" id="destination" aria-labelledby="dest-title">
+  <div class="wrap dest__grid">
+    <div class="dest__copy">
+      <p class="mono label" data-reveal>§ 01 — The destination</p>
+      <h2 class="h2" id="dest-title" data-split>More than a charging stop.</h2>
+      <p class="lead" data-reveal>STILLWATT imagines the charging stop as a place worth arriving at: calm architecture, clear bays and somewhere comfortable to spend the time while your car takes on charge.</p>
+      <ul class="pillars">
+        <li data-reveal><span class="mono">A</span><div><h3>Convenient charging</h3><p>Pull in, plug in and carry on with your day.</p></div></li>
+        <li data-reveal><span class="mono">B</span><div><h3>A comfortable stop</h3><p>Shelter, light and room to stretch your legs.</p></div></li>
+        <li data-reveal><span class="mono">C</span><div><h3>Modern infrastructure</h3><p>Clean, contemporary charging bays, thoughtfully laid out.</p></div></li>
+        <li data-reveal><span class="mono">D</span><div><h3>Designed as a place</h3><p>Architecture that makes the pause feel intentional.</p></div></li>
+      </ul>
+    </div>
+    <div class="dest__visual">
+      <figure class="dest__main clip" data-clip>
+        <img src="assets/img/pavilion-1800.webp" srcset="assets/img/pavilion-900.webp 900w, assets/img/pavilion-1800.webp 1800w" sizes="(min-width: 900px) 55vw, 100vw" alt="A white electric car plugged into a charging post at dusk beside a timber shelter with warm lighting" loading="lazy" width="1800" height="1036" data-parallax="-8">
+      </figure>
+      <figure class="dest__inset clip" data-clip>
+        <img src="assets/img/canopy-900.webp" alt="Detail of a timber canopy structure lit from below at night" loading="lazy" width="900" height="600">
+      </figure>
+      <p class="mono dest__tag" aria-hidden="true">Fig. 01 — Arrival at dusk</p>
+    </div>
+  </div>
+</section>
+
+<!-- C. EXPERIENCE -->
+<section class="exp" id="experience" aria-labelledby="exp-title">
+  <div class="wrap">
+    <header class="exp__head">
+      <p class="mono label" data-reveal>§ 02 — The charging experience</p>
+      <h2 class="h2" id="exp-title" data-split>Three simple steps.</h2>
+    </header>
+    <div class="exp__track">
+      <svg class="cable" viewBox="0 0 1200 1600" preserveAspectRatio="none" aria-hidden="true">
+        <path class="cable__shadow" d="M600 0 C 600 120, 980 160, 980 360 S 220 560, 220 800 S 980 1040, 980 1240 S 600 1460, 600 1600"/>
+        <path class="cable__line" d="M600 0 C 600 120, 980 160, 980 360 S 220 560, 220 800 S 980 1040, 980 1240 S 600 1460, 600 1600" pathLength="1"/>
+      </svg>
+      <ol class="steps">
+        <li class="step" data-step>
+          <div class="step__num" aria-hidden="true">01</div>
+          <div class="step__body">
+            <h3 class="h3"><span class="mono">01 —</span> Arrive</h3>
+            <p>Find your charging bay and park.</p>
+          </div>
+          <figure class="step__img clip" data-clip><img src="assets/img/arrival-900.webp" srcset="assets/img/arrival-900.webp 900w, assets/img/arrival-1800.webp 1800w" sizes="(min-width: 900px) 40vw, 100vw" alt="A white electric SUV pulling into a bright, covered parking bay, its tail lights leaving red streaks" loading="lazy" width="900" height="675"></figure>
+        </li>
+        <li class="step step--alt" data-step>
+          <div class="step__num" aria-hidden="true">02</div>
+          <div class="step__body">
+            <h3 class="h3"><span class="mono">02 —</span> Connect</h3>
+            <p>Connect your EV to the charging point.</p>
+          </div>
+          <figure class="step__img clip" data-clip><img src="assets/img/connect-900.webp" srcset="assets/img/connect-900.webp 900w, assets/img/connect-1800.webp 1800w" sizes="(min-width: 900px) 40vw, 100vw" alt="A hand plugging a charging connector into the port of a white electric car in warm sunlight" loading="lazy" width="900" height="600"></figure>
+        </li>
+        <li class="step" data-step>
+          <div class="step__num" aria-hidden="true">03</div>
+          <div class="step__body">
+            <h3 class="h3"><span class="mono">03 —</span> Recharge</h3>
+            <p>Take a break while your vehicle charges.</p>
+          </div>
+          <figure class="step__img clip" data-clip><img src="assets/img/coffee-640.webp" srcset="assets/img/coffee-640.webp 640w, assets/img/coffee-1100.webp 1100w" sizes="(min-width: 900px) 40vw, 100vw" alt="A steaming mug on a wooden table in front of a sunlit window" loading="lazy" width="640" height="960"></figure>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- D. INFRASTRUCTURE -->
+<section class="infra" id="infrastructure" aria-labelledby="infra-title">
+  <div class="wrap">
+    <header class="infra__head">
+      <p class="mono label label--lime" data-reveal>§ 03 — Charging infrastructure</p>
+      <h2 class="h2" id="infra-title" data-split>Built to be easy. Lit to be welcoming.</h2>
+      <p class="lead" data-reveal>Modern charging units, multiple bays and a layout that makes sense the moment you pull in.</p>
+    </header>
+
+    <div class="infra__grid">
+      <figure class="infra__tall clip" data-clip>
+        <img src="assets/img/bollard-640.webp" srcset="assets/img/bollard-640.webp 640w, assets/img/bollard-1100.webp 1100w" sizes="(min-width: 900px) 30vw, 100vw" alt="A dark charging post at dusk with a glowing lamp head and a connected cable" loading="lazy" width="640" height="960" data-parallax="-6">
+        <figcaption class="mono">Charging units · illustrative</figcaption>
+      </figure>
+
+      <div class="pillar-card" aria-labelledby="mock-title">
+        <p class="mono label" id="mock-title">Concept bay · design study</p>
+        <svg class="pillar" viewBox="0 0 420 520" role="img" aria-label="Line drawing of a STILLWATT charging bay concept: a slim charging pillar with a lit halo, a coiled cable, a marked parking bay and a canopy line above.">
+          <g class="pl-grid"><path d="M0 470H420M0 420H420M60 0V520M360 0V520"/></g>
+          <path class="pl-canopy" d="M20 40H400" />
+          <path class="pl-canopy pl-canopy--thin" d="M20 52H400" />
+          <rect class="pl-body" x="150" y="140" width="84" height="280" rx="18"/>
+          <rect class="pl-halo" x="150" y="140" width="84" height="16" rx="8"/>
+          <rect class="pl-screen" x="166" y="186" width="52" height="64" rx="6"/>
+          <circle class="pl-socket" cx="192" cy="290" r="12"/>
+          <path class="pl-cable" d="M192 302 C 192 360, 250 350, 262 392 S 300 450, 340 440" pathLength="1"/>
+          <circle class="pl-plug" cx="340" cy="440" r="7"/>
+          <path class="pl-bay" d="M60 470 L 110 420 M 360 470 L 310 420"/>
+          <g class="pl-notes">
+            <path d="M234 148 H 300 V 100 H 400"/><text x="400" y="92" text-anchor="end">Lit halo · find your bay</text>
+            <path d="M166 218 H 90 V 180 H 20"/><text x="20" y="172">Clear on-screen guidance</text>
+            <path d="M262 392 H 330 V 340 H 400"/><text x="400" y="332" text-anchor="end">Easy-reach cable</text>
+            <path d="M85 445 H 20"/><text x="20" y="438">Marked, spacious bay</text>
+          </g>
+        </svg>
+        <p class="pillar-card__note">An original STILLWATT bay concept, drawn for this page. It shows design intent only, not a specific charger, power rating or connector type.</p>
+      </div>
+
+      <figure class="infra__wide clip" data-clip>
+        <img src="assets/img/wallunit-900.webp" srcset="assets/img/wallunit-900.webp 900w, assets/img/wallunit-1800.webp 1800w" sizes="(min-width: 900px) 40vw, 100vw" alt="A white electric car connected to a wall-mounted charging unit against a dark glass facade" loading="lazy" width="900" height="600">
+        <figcaption class="mono">Bays · illustrative</figcaption>
+      </figure>
+    </div>
+
+    <ul class="features">
+      <li data-reveal><span class="mono">01</span><h3>Modern charging units</h3><p>Contemporary equipment with clear, simple controls.</p></li>
+      <li data-reveal><span class="mono">02</span><h3>Multiple bays</h3><p>Room for several vehicles to charge side by side.</p></li>
+      <li data-reveal><span class="mono">03</span><h3>Clear parking &amp; access</h3><p>Straightforward entry, marked bays, easy exit.</p></li>
+      <li data-reveal><span class="mono">04</span><h3>Well lit, day and night</h3><p>Canopy lighting that feels safe and welcoming.</p></li>
+    </ul>
+    <p class="mono fine">Charger equipment, connector types and availability are to be confirmed by the operator.</p>
+  </div>
+</section>
+
+<!-- E. PAUSE -->
+<section class="pause" id="pause" aria-labelledby="pause-title">
+  <div class="wrap">
+    <header class="pause__head">
+      <p class="mono label" data-reveal>§ 04 — The place to pause</p>
+      <h2 class="h2" id="pause-title" data-split>Time well spent while you charge.</h2>
+      <p class="lead" data-reveal>Picture a quiet seat, a warm drink and a moment to reset before the next stretch of road.</p>
+    </header>
+    <div class="pause__grid">
+      <figure class="pause__a clip" data-clip>
+        <img src="assets/img/cafe-640.webp" srcset="assets/img/cafe-640.webp 640w, assets/img/cafe-1100.webp 1100w" sizes="(min-width: 900px) 34vw, 100vw" alt="A modern café with low tables, upholstered chairs and a long bar under warm pendant light" loading="lazy" width="640" height="960" data-parallax="-6">
+        <figcaption><span class="mono">i.</span> Coffee &amp; refreshments</figcaption>
+      </figure>
+      <figure class="pause__b clip" data-clip>
+        <img src="assets/img/window-640.webp" srcset="assets/img/window-640.webp 640w, assets/img/window-1100.webp 1100w" sizes="(min-width: 900px) 30vw, 100vw" alt="A bright window bar with wooden stools looking out onto a leafy tree" loading="lazy" width="640" height="960" data-parallax="6">
+        <figcaption><span class="mono">ii.</span> Relaxed seating</figcaption>
+      </figure>
+      <div class="pause__c">
+        <figure class="clip" data-clip>
+          <img src="assets/img/lounge-640.webp" srcset="assets/img/lounge-640.webp 640w, assets/img/lounge-1100.webp 1100w" sizes="(min-width: 900px) 26vw, 100vw" alt="Soft sofas and shelves of books in a calm lounge" loading="lazy" width="640" height="960">
+          <figcaption><span class="mono">iii.</span> A comfortable waiting space</figcaption>
+        </figure>
+        <blockquote class="pause__quote" data-reveal>
+          <p>“The best part of the journey can be the part where you stop.”</p>
+          <cite class="mono">— STILLWATT design principle</cite>
+        </blockquote>
+      </div>
+    </div>
+    <p class="notice" data-reveal><span class="mono">Illustrative</span> These images show the kind of atmosphere the concept aims for. Specific amenities would be confirmed for each real location.</p>
+  </div>
+</section>
+
+<!-- F. JOURNEY -->
+<section class="journey" id="journey" aria-labelledby="journey-title">
+  <div class="journey__pin">
+    <header class="journey__head wrap">
+      <p class="mono label label--lime">§ 05 — Designed for the electric journey</p>
+      <h2 class="h2" id="journey-title">Whatever you drive, wherever you’re headed.</h2>
+    </header>
+    <div class="journey__rail" data-rail>
+      <figure class="jcard">
+        <img src="assets/img/sedan-900.webp" srcset="assets/img/sedan-900.webp 900w, assets/img/sedan-1800.webp 1800w" sizes="(min-width: 900px) 46vw, 86vw" alt="A white electric sedan cornering on a quiet mountain road" loading="lazy" width="900" height="600">
+        <figcaption><span class="mono">J/01</span><strong>The sedan</strong> Long days, smooth roads, one easy stop.</figcaption>
+      </figure>
+      <figure class="jcard">
+        <img src="assets/img/suv-900.webp" srcset="assets/img/suv-900.webp 900w, assets/img/suv-1800.webp 1800w" sizes="(min-width: 900px) 46vw, 86vw" alt="A dark electric SUV parked on a sunlit road through a pine forest" loading="lazy" width="900" height="600">
+        <figcaption><span class="mono">J/02</span><strong>The SUV</strong> Family trips and weekends away.</figcaption>
+      </figure>
+      <figure class="jcard">
+        <img src="assets/img/arrival-900.webp" srcset="assets/img/arrival-900.webp 900w, assets/img/arrival-1800.webp 1800w" sizes="(min-width: 900px) 46vw, 86vw" alt="An electric car arriving into a softly lit charging bay" loading="lazy" width="900" height="675">
+        <figcaption><span class="mono">J/03</span><strong>The arrival</strong> A bay that’s easy to find and easy to use.</figcaption>
+      </figure>
+      <figure class="jcard">
+        <img src="assets/img/plug-900.webp" srcset="assets/img/plug-900.webp 900w, assets/img/plug-1800.webp 1800w" sizes="(min-width: 900px) 46vw, 86vw" alt="Close-up of a charging connector seated in a car’s charging port, ringed in blue light" loading="lazy" width="900" height="599">
+        <figcaption><span class="mono">J/04</span><strong>The connection</strong> Plug in, then step away.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- G. VISIT -->
+<section class="visit" id="visit" aria-labelledby="visit-title">
+  <div class="wrap visit__grid">
+    <div class="visit__panel" aria-hidden="true">
+      <svg class="locmap" viewBox="0 0 520 520">
+        <defs><pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" class="lm-gridline"/></pattern></defs>
+        <rect width="520" height="520" fill="url(#g)"/>
+        <path class="lm-road" d="M-20 380 C 120 360, 180 260, 300 250 S 480 140, 540 120"/>
+        <path class="lm-road lm-road--minor" d="M120 -20 C 140 120, 220 200, 260 250 S 300 420, 280 540"/>
+        <path class="lm-route" d="M-20 380 C 120 360, 180 260, 300 250" pathLength="1"/>
+        <circle class="lm-pulse" cx="300" cy="250" r="60"/>
+        <circle class="lm-ring" cx="300" cy="250" r="34"/>
+        <circle class="lm-pin" cx="300" cy="250" r="10"/>
+        <text class="lm-label" x="346" y="240">STILLWATT</text>
+        <text class="lm-label lm-label--dim" x="346" y="260">Location to be confirmed</text>
+      </svg>
+      <p class="mono visit__panel-note">Illustrative location panel</p>
+    </div>
+
+    <div class="visit__copy">
+      <p class="mono label" data-reveal>§ 06 — Visit</p>
+      <h2 class="h2" id="visit-title" data-split>Find your next stop.</h2>
+      <p class="lead" data-reveal>Plan your route around a better kind of break. Pull in, plug in and take a moment for yourself.</p>
+
+      <dl class="details" data-reveal>
+        <div><dt class="mono">Address</dt><dd data-field="address"><span class="ph">[Address to be added]</span></dd></div>
+        <div><dt class="mono">Opening hours</dt><dd data-field="hours"><span class="ph">[Opening hours to be added]</span></dd></div>
+        <div><dt class="mono">Phone</dt><dd data-field="phone"><span class="ph">[Phone number to be added]</span></dd></div>
+        <div><dt class="mono">Email</dt><dd data-field="email"><span class="ph">[Email to be added]</span></dd></div>
+      </dl>
+
+      <div class="visit__ctas" data-reveal>
+        <a class="btn btn--lime" href="#visit" data-directions>Get Directions <span class="btn__arrow" aria-hidden="true">↗</span></a>
+        <a class="btn btn--line" href="#contact">Get in Touch</a>
+      </div>
+      <p class="mono fine" data-directions-note hidden>Directions will open in your maps app once the location is published.</p>
+    </div>
+  </div>
+
+  <div class="wrap contact" id="contact">
+    <div class="contact__intro">
+      <p class="mono label">Get in touch</p>
+      <h2 class="h3">Questions, partnerships or site enquiries.</h2>
+      <p>Send a note and the team will come back to you.</p>
+    </div>
+    <form class="form" data-form novalidate>
+      <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field field--full"><label for="f-topic">I’m interested in</label>
+        <select id="f-topic" name="topic"><option>Visiting</option><option>Hosting a charging destination</option><option>Partnerships</option><option>Something else</option></select></div>
+      <div class="field field--full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="4" required></textarea></div>
+      <div class="form__foot field--full">
+        <button class="btn btn--lime" type="submit">Send message</button>
+        <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- H. FINAL CTA -->
+<section class="final" aria-labelledby="final-title">
+  <div class="final__media" aria-hidden="true">
+    <img src="assets/img/trails-1800.webp" srcset="assets/img/trails-900.webp 900w, assets/img/trails-1800.webp 1800w" sizes="100vw" alt="" loading="lazy" width="1800" height="1200" data-parallax="-10">
+  </div>
+  <div class="final__orb" aria-hidden="true"></div>
+  <div class="wrap final__inner">
+    <p class="mono label label--lime" data-reveal>Your next stop</p>
+    <h2 class="final__title" id="final-title" data-split>Your next stop.<br>A better kind of charge.</h2>
+    <p class="lead" data-reveal>Make every journey a little more effortless.</p>
+    <a class="btn btn--lime btn--lg" href="#contact" data-reveal>Get in Touch <span class="btn__arrow" aria-hidden="true">→</span></a>
+  </div>
+</section>
+</main>
+
+<!-- I. FOOTER -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <a class="brand" href="#top" aria-label="STILLWATT, back to top">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" class="ring-bg"/><path d="M20 5a15 15 0 1 1-13.9 9.3" class="ring-arc"/><circle cx="20" cy="20" r="4" class="ring-dot"/></svg>
+        <span class="brand__word">STILLWATT</span>
+      </a>
+      <p>Charge Forward. Stay a While.</p>
+    </div>
+    <nav aria-label="Footer">
+      <p class="mono">Explore</p>
+      <ul>
+        <li><a href="#destination">Destination</a></li>
+        <li><a href="#experience">How it works</a></li>
+        <li><a href="#infrastructure">Infrastructure</a></li>
+        <li><a href="#pause">Place to pause</a></li>
+        <li><a href="#visit">Visit</a></li>
+      </ul>
+    </nav>
+    <div>
+      <p class="mono">Contact</p>
+      <ul>
+        <li data-field="email"><span class="ph">[Email to be added]</span></li>
+        <li data-field="phone"><span class="ph">[Phone to be added]</span></li>
+        <li data-field="address"><span class="ph">[Address to be added]</span></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono">Follow</p>
+      <ul class="socials" data-socials>
+        <li><a href="#" data-social="instagram" aria-disabled="true">Instagram <span class="ph">(link to be added)</span></a></li>
+        <li><a href="#" data-social="linkedin" aria-disabled="true">LinkedIn <span class="ph">(link to be added)</span></a></li>
+        <li><a href="#" data-social="facebook" aria-disabled="true">Facebook <span class="ph">(link to be added)</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__base">
+    <p>© <span data-year>2026</span> STILLWATT. All rights reserved.</p>
+    <p class="footer__note">STILLWATT is an illustrative concept created by <strong>Compass Digital</strong>. It is not a real operating charging location. Photography from Unsplash is used under the Unsplash License; see CREDITS.md.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="script.js?v=1" defer></script>
+</body>
+</html>
